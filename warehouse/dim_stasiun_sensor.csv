@@ -1,0 +1,4 @@
+id_sensor,kode_sensor,zona_waduk,elevasi_maks_mdpl,status_kalibrasi
+1,SNS-JTG-01,Intake Bendungan Utama,262.0,Terkalibrasi
+2,SNS-JTG-02,Saluran Pelimpah Timur,262.0,Terkalibrasi
+3,SNS-JTG-03,Rumah Pembangkit Turbin,262.0,Terkalibrasi

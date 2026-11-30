@@ -1,0 +1,33 @@
+name: Otomatisasi ETL Data Warehouse PLTA Jatigede
+
+on:
+  schedule:
+    # Berjalan otomatis setiap hari pukul 08:00 WIB (01:00 UTC)
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+    # Mengizinkan eksekusi manual langsung dari aplikasi GitHub HP
+
+permissions:
+  contents: write
+
+jobs:
+  build-data-warehouse:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repositori
+        uses: actions/checkout@v4
+
+      - name: Setup Lingkungan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Jalankan Pipeline ETL Data Warehouse
+        run: python etl_dw_jatigede.py
+
+      - name: Simpan Hasil Data Warehouse ke Repositori
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "GitHub Actions ETL Bot"
+          git add warehouse/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(etl): pembaruan otomatis star schema data warehouse" && git push)

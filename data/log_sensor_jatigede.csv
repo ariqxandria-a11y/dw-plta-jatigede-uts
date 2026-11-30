@@ -1,0 +1,11 @@
+tanggal,kode_sensor,zona_waduk,elevasi_mdpl,inflow_m3s,outflow_turbin_m3s,daya_mw
+2026-11-20,SNS-JTG-01,Intake Bendungan Utama,258.40,142.5,118.0,94.2
+2026-11-21,SNS-JTG-01,Intake Bendungan Utama,258.75,165.0,125.5,101.8
+2026-11-22,SNS-JTG-02,Saluran Pelimpah Timur,259.10,188.4,132.0,106.5
+2026-11-23,SNS-JTG-02,Saluran Pelimpah Timur,259.45,210.2,140.0,112.0
+2026-11-24,SNS-JTG-03,Rumah Pembangkit Turbin,259.20,175.6,138.5,110.4
+2026-11-25,SNS-JTG-03,Rumah Pembangkit Turbin,258.95,154.0,128.0,102.9
+2026-11-26,SNS-JTG-01,Intake Bendungan Utama,259.60,224.8,145.0,115.6
+2026-11-27,SNS-JTG-02,Saluran Pelimpah Timur,260.05,248.0,150.0,118.4
+2026-11-28,SNS-JTG-01,Intake Bendungan Utama,-99.0,0.0,0.0,0.0
+2026-11-29,SNS-JTG-03,Rumah Pembangkit Turbin,259.85,196.3,142.0,113.8

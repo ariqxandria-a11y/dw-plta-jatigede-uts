@@ -1,7 +1,7 @@
 id_cuaca,kategori_hujan,suhu_maks_c,kecepatan_angin_kmh,status_siaga_waduk
 1,Hujan Sedang,30.1,10.2,Operasional Normal
 2,Hujan Sedang,30.1,10.2,Optimal Pembangkitan
-3,Cerah Berawan,33.5,11.0,Optimal Pembangkitan
+3,Hujan Sedang,30.1,10.2,Optimal Pembangkitan
 4,Cerah Berawan,33.2,16.4,Optimal Pembangkitan
 5,Hujan Lebat,32.5,11.1,Optimal Pembangkitan
 6,Hujan Sedang,32.9,10.5,Optimal Pembangkitan

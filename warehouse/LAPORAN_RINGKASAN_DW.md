@@ -1,6 +1,6 @@
 # Laporan Eksekusi Otomatis Data Warehouse PLTA Jatigede
 
-- **Waktu Pembaruan ETL:** 2026-12-20 13:02:01 WIB
+- **Waktu Pembaruan ETL:** 2026-12-21 14:04:53 WIB
 - **Total Data Valid Dimuat:** 9 baris
 - **Total Data Anomali Dibersihkan:** 1 baris
 - **Rata-rata Elevasi Muka Air:** 259.26 mdpl
